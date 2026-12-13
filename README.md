@@ -136,3 +136,12 @@ FR : Aligner les révisions d’indicateur sur les seules années communes sans 
 EN: Align indicator revisions on matched years without imputation.
 
 ES: Alinear revisiones de indicadores solo en años comunes sin imputación.
+
+
+## Mise à jour / Update / Actualización
+
+Les différences numériques hors plage sont signalées quand deux séries sont alignées.
+
+Reject out-of-range numeric differences when aligning indicator series.
+
+Rechazar diferencias numéricas fuera de rango al alinear series de indicadores.
